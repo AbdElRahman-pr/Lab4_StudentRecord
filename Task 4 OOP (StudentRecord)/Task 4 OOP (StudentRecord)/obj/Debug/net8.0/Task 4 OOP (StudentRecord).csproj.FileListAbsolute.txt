@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\bin\Debug\net8.0\Task 4 OOP (StudentRecord).exe
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\bin\Debug\net8.0\Task 4 OOP (StudentRecord).deps.json
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\bin\Debug\net8.0\Task 4 OOP (StudentRecord).runtimeconfig.json
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\bin\Debug\net8.0\Task 4 OOP (StudentRecord).dll
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\bin\Debug\net8.0\Task 4 OOP (StudentRecord).pdb
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).AssemblyInfo.cs
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).dll
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\refint\Task 4 OOP (StudentRecord).dll
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).pdb
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\Task 4 OOP (StudentRecord).genruntimeconfig.cache
+C:\Users\User\source\repos\Task 4 OOP (StudentRecord)\Task 4 OOP (StudentRecord)\obj\Debug\net8.0\ref\Task 4 OOP (StudentRecord).dll
